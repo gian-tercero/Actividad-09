@@ -1,0 +1,17 @@
+h1 {
+    font-size: 10vw;
+    font-family: 'Triomphe', serif; 
+    font-style: normal;
+}
+
+h2 {
+    font-style: italic;
+    font-size: 40px;
+    font-family: 'Sofia', sans-serif;
+}
+
+h3 {
+    font-style: oblique;
+    font-size: 2.5em;
+    font-family: 'Audiowide', sans-serif;
+}

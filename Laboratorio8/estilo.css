@@ -1,0 +1,22 @@
+table, td {
+    border: 1px solid #00ee40;
+}
+
+table {
+    border-spacing: 0; 
+    overflow-x: auto;  
+}
+
+th {
+    text-align: center;
+    padding: 10px;
+}
+
+thead th {
+    background-color: #086a4d;
+    color: white;             
+}
+
+tr:hover {
+    background-color: rgb(73, 218, 128); 
+}
